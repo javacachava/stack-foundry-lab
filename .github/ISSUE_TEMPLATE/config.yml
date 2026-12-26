@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilidad de seguridad
+    url: https://github.com/javacachava/stack-foundry-lab/security/advisories/new
+    about: Use el aviso privado; no publique los detalles en un issue.
