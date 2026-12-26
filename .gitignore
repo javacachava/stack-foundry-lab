@@ -15,3 +15,6 @@ coverage/
 *.log
 .wrangler/
 .vercel/
+__pycache__/
+*.pyc
+.venv/

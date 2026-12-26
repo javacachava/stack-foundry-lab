@@ -26,5 +26,4 @@ Solo la rama `main`.
 - No se versionan secretos: `.env` está ignorado y `.env.example` solo contiene nombres de variables o valores ficticios.
 - Las dependencias se actualizan con Dependabot y `npm audit` se ejecuta en cada cambio.
 - Las acciones de GitHub están fijadas por *commit* y el flujo de CI solo recibe permisos de lectura.
-- El diseño de producción (autenticación, autorización, aislamiento de datos) está descrito en
-  [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md); el prototipo no lo implementa todavía.
+- El diseño de producción (autenticación, autorización, aislamiento de datos) está descrito en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md); el prototipo no lo implementa todavía.
