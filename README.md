@@ -107,6 +107,6 @@ docs/                 Arquitectura, hoja de ruta, ADR, especificación, QA, dise
 
 ## Licencia y créditos
 
-El código no tiene licencia de reutilización por ahora; se publica para su revisión. Las tipografías (Barlow Semi Condensed y Martian Mono, SIL OFL), React y Zod (MIT) y los iconos Lucide (ISC) conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md).
+El código y los textos propios se publican bajo licencia MIT (véase [LICENSE](LICENSE)). Las tipografías (Barlow Semi Condensed y Martian Mono, SIL OFL), React y Zod (MIT) y los iconos Lucide (ISC) conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md).
 
 Autoría: Oliver Ascencio · [oliverascencio.com](https://oliverascencio.com)
